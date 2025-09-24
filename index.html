@@ -12,231 +12,317 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
-    <div class="main-container">
-        <div class="flex-row">
-            <div class="frame">
-                <a href="#homeSection" class="wisata-bahari">Wisata Bahari Bintan</a>
-                <input type="checkbox" id="nav-toggle" class="nav-toggle">
-                <label for="nav-toggle" class="nav-toggle-label">☰</label>
-                <div class="navbar">
-                    <div class="frame-1">
-                        <div class="frame-2">
-                            <a href="#aboutSection" class="about">About</a>
-                            <a href="#gallerySection" class="gallery">Gallery</a>
-                        </div>
-                        <div class="frame-3">
-                            <a href="#homeSection" class="home-button">Home</a>
-                        </div>
-                    </div>
-                </div>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">Bintan Paradise</a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="#home" class="nav-link">Home</a>
+            <a href="#about" class="nav-link">About</a>
+            <a href="#destinations" class="nav-link">Destinations</a>
+            <a href="#gallery" class="nav-link">Gallery</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content fade-in">
+            <p class="hero-subtitle">PREMIUM ISLAND GETAWAY</p>
+            <h1 class="hero-title" id="hero-text">Discover Bintan's Hidden Paradise</h1>
+            <p class="hero-description" id="hero-desc">
+                Experience the pristine beauty of Trikora Beach with its white sandy shores, 
+                crystal-clear turquoise waters, and luxury resort accommodations. 
+                Your perfect tropical escape awaits.
+            </p>
+            <a href="#destinations" class="hero-cta">
+                Explore Destinations <i class="fas fa-arrow-right"></i>
+            </a>
+        </div>
+        
+        <!-- Search Card -->
+        <div class="search-card fade-in">
+            <div class="search-item">
+                <div class="search-label">Location</div>
+                <div class="search-value" id="search-location">Bintan Island</div>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-item">
+                <div class="search-label">Experience</div>
+                <div class="search-value" id="search-experience">Premium Beach Resort</div>
+            </div>
+            <div class="search-divider"></div>
+            <div class="search-item">
+                <div class="search-label">Activities</div>
+                <div class="search-value" id="search-activities">Water Sports & Relaxation</div>
             </div>
         </div>
-        <section class="row-dcb" id="homeSection">
-            <span class="best-tour">We found the best tour for you</span>
-            <span class="pesona-pulau-bintan" id="hero-text">
-                jelajahi pesona pulau Bintan dengan pengalaman wisata terbaik yang
-                telah kami pilih untuk Anda! Destinasi Pantai berpasir putih yang
-                memukau setiap wisata menawarkan keindahan yang tak terlupakan.
-              </span>
-        </section>
-    </div>
-    <div class="content-container">
-        <div class="rectangle">
-            <div class="flex-row-2">
-                <span class="location">Location</span>
-                <span class="refreshing">Refreshing</span>
-                <span class="beautiful-ambience">Beautiful Ambience</span>
-            </div>
-            <div class="flex-row-3">
-                <div class="garis-1"></div>
-                <div class="garis-2"></div>
-                <span class="bintan">Bintan</span>
-                <span class="beautiful-charming">Beautiful and Charming</span>
-                <span class="pick-a-date">Pick a date</span>
-            </div>
-        </div>
-        <span class="explorer">Explore Popular Tourist Attractions</span>
-        <span class="destinasi" id="hero-text2">
-            Jelajahi destinasi alam pulau bintan, nikmati pemandangan yang memukau,
-            dan rasakan keramahan masyarakat lokal dalam petualangan seru Anda di
-            tanah penuh pesona ini.
-          </span>
-        <div class="button">
-            <button class="pantai"><span class="button-pantai">Pantai</span></button>
-        </div>
-        <div class="rectangle-kepri">
-            <div class="rectangle-a">
-              <div class="flex-column">
-                <span class="kepri">Kepulau Riau</span>
-                <span class="temukan" id="hero-text3">
-                    Temukan keindahan sejati di Kepulauan Riau, surga tropis yang
-                    menyajikan panorama alam menakjubkan, pantai berpasir putih, dari
-                    pulau bintan
-                  </span>
-              </div>
-              <div class="frame-4">
-                <div class="frame-5">
-                  <div class="travel">
-                    <i class="fa-solid fa-globe"></i>
-                  </div>
-                  <span class="nature">Nature & Adventure</span>
-                </div>
-              </div>
-            </div>
-        </div>
-        <span class="discover">
-            Discover All Tanjung Pinang Bintan Tourism Destinations With Us, Better than Others!
-        </span>
-        <span class="road" id="hero-text4">
-            Setiap perjalanan dimulai dari langkah pertama. Biarkan Keep Travel yang
-            menemanimu menjelajahi keindahan Tanjung Pinang dan Bintan! Mau healing
-            di pantai cantik atau eksplorasi sudut-sudut seru pulau? Dengan Keep
-            Travel, semua jadi lebih mudah. Booking tempat wisata favorit, sewa
-            motor untuk jalan-jalan tanpa batas, dan nikmati liburan yang
-            benar-benar bebas — semua dalam genggamanmu. Mulai sekarang, tak perlu
-            ribet lagi cari transportasi atau tiket masuk. Keep Travel hadir buat
-            kamu yang mau liburan simpel, santai, dan penuh kenangan seru. Karena
-            momen indah itu layak didapat dengan cara yang gampang.
-          </span>
-        <div class="frame-6">
-            <div class="line-1"></div>
-            <section class="about-us" id="aboutSection">About Us</section>
-            <div class="line-2"></div>
-        </div>
-        <div class="frame-11">
-            <div class="frame-12">
-                <div class="frame-13">
-                    <img class="images" src="src/Image/lagoi.png" alt="Pantai Trikora">
-                </div>
-                <div class="frame-14">
-                    <span class="trikora">Trikora Beach</span>
-                    <div class="frame-15">
-                        <span class="trikora-about" id="hero-text5">
-                            Terletak di pesisir timur Pulau Bintan, Pantai Trikora adalah
-                            surga tropis dengan pasir putih yang lembut dan air laut jernih
-                            kebiruan. Pantai ini menjadi destinasi favorit wisatawan karena
-                            keindahan alamnya yang masih alami dan suasana yang tenang.
-                            Cocok untuk bersantai, berenang, atau sekadar menikmati
-                            pemandangan laut yang memukau
-                          </span>
-                          <span class="about-muted" id="hero-text6">
-                            Autentik dan menenangkan, Pantai Trikora menawarkan pengalaman
-                            wisata yang jauh dari hiruk pikuk kota. Jangan lupa mencoba
-                            kuliner laut segar dari warung-warung sekitar pantai.
-                          </span>
-                    </div>
-                    <div class="medium-button">
-                        <a href="historytrikora/trikorabeach.html" class="read">Read More</a>
-                    </div>
-                </div>
-            </div>
-            <div class="frame-19">
-                <div class="frame-1a">
-                    <span class="why-trikora">Why Trikora Beach?</span>
-                    <div class="frame-1c">
-                        <span class="trikora-beach" id="hero-text7">
-                            Pantai Trikora bukan sekadar destinasi wisata biasa. Keindahan
-                            pasir putih yang membentang luas, ombak yang tenang, serta
-                            hamparan pohon kelapa menciptakan suasana tropis yang sempurna
-                            untuk melepas penat. Suasana yang damai menjadikannya tempat
-                            ideal untuk liburan bersama keluarga, pasangan, atau bahkan solo
-                            traveler.
-                          </span>
-                          <span class="beach-muted" id="hero-text8">
-                            Dibandingkan pantai lain, Trikora menawarkan pengalaman yang
-                            lebih otentik dan alami, jauh dari keramaian wisata komersial.
-                            Di sini, Anda bisa menikmati keindahan alam yang sesungguhnya,
-                            tanpa gangguan.
-                          </span>
-                    </div>
-                    <div class="medium-button-2">
-                        <a href="whytrikora/whytrikora.html" class="more">Read More</a>
-                    </div>
-                </div>
-                <div class="frame-21"><img class="images-2" src="src/Image/pantai.png" alt="Pantai Trikora"></div>
-            </div>
-        </div>
-        <div class="container">
-            <div class="gallery-header">
-                <section class="gallery-title" id="gallerySection">
-                    <h1>From The Gallery</h1>
-                    <p class="gallery-description" id="hero-text9">
-                        Pantai Trikora memiliki keindahan yang tiada tara, Dengan Sunset
-                        dan Sunrise menyejukan mata. sehingga cocok bagi pelancong yang
-                        mencari kedamaian dan ingin merasakan suasana pantai yang masih
-                        alami.
-                      </p>
-                </section>
-                <button class="view-all-btn">View All Images</button>
-            </div>
-            <div class="gallery-grid">
-                <div class="gallery-item"><img src="src/Image/bintan-island.jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/pantai-trikora (1).jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/pantai-trikora.jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/photo1jpg.jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/quite-place-with-nice.jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/welcome-to-the-island.jpg" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/sunset.png" alt=""></div>
-                <div class="gallery-item"><img src="src/Image/sunrise.png" alt=""></div>
-            </div>
-        </div>
-        <div class="travel-gallery">
+    </section>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- About Section -->
+        <section class="section" id="about">
             <div class="container">
-                <div class="travel-grid">
-                    <div class="travel-item large"><img src="src/Image/trikora-beach-club-resort.jpg" alt="Trikora Beach Club Resort"></div>
-                    <div class="travel-item top-right-1"><img src="src/Image/the-beach.jpg" alt="Pantai Trikora dengan Pasir Putihnya"></div>
-                    <div class="travel-item top-right-2"><img src="src/Image/featured.png" alt="Tropical resort restaurant at sunset"></div>
-                    <div class="travel-item bottom-right-1"><img src="src/Image/vila.png" alt="Overwater bungalows in tropical lagoon"></div>
-                    <div class="travel-item bottom-right-2"><img src="src/Image/penginapan.png" alt="Mountain lodge with scenic view"></div>
+                <div class="section-header fade-in">
+                    <p class="section-subtitle">About Bintan</p>
+                    <h2 class="section-title" id="about-title">Discover Indonesia's Premier Island Destination</h2>
+                    <p class="section-description" id="about-desc">
+                        Explore the natural wonders of Bintan Island, where pristine beaches meet luxury accommodations. 
+                        Experience the warmth of local hospitality on your exciting adventure in this enchanting paradise.
+                    </p>
+                </div>
+                
+                <div class="featured-section">
+                    <div class="container">
+                        <div class="featured-grid">
+                            <div class="featured-content slide-in-left">
+                                <span class="section-subtitle">RIAU ISLANDS</span>
+                                <h3 id="kepri-title">Kepulauan Riau</h3>
+                                <p id="kepri-desc">
+                                    Discover the authentic beauty of the Riau Islands, a tropical paradise 
+                                    showcasing stunning natural panoramas and pristine white sandy beaches 
+                                    across Bintan Island's magnificent coastline.
+                                </p>
+                                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
+                                    <div style="display: flex; align-items: center; gap: 0.5rem;">
+                                        <div style="background: var(--accent-teal); color: white; padding: 0.5rem; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
+                                            <i class="fa-solid fa-globe"></i>
+                                        </div>
+                                        <span style="color: var(--accent-teal); font-weight: 600;">Nature & Adventure</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="featured-image slide-in-right">
+                                <img src="src/Image/Kepri.png" alt="Kepulauan Riau Beauty">
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
-        </div>
-        <footer class="footer">
-            <div class="footer-container">
-                <div class="footer-brand">
-                    <h1 class="brand-title">Wisata Bahari Bintan</h1>
-                    <div class="language-section">
-                        <label class="language-label">Language</label>
-                        <div class="language-wrapper">
-                            <img id="flag-preview" src="src/Image/indo.png" alt="Flag" width="20" height="14">
-                            <select class="language-select" id="lang-select">
-                                <option value="id">Indonesia (ID)</option>
-                                <option value="en">English (EN)</option>
-                            </select>
-                        </div>
-                    </div>                      
+        </section>
+
+        <!-- Destinations Section -->
+        <section class="section featured-section" id="destinations">
+            <div class="container">
+                <div class="section-header fade-in">
+                    <p class="section-subtitle">Our Destinations</p>
+                    <h2 class="section-title">Discover Tanjung Pinang & Bintan</h2>
+                    <p class="section-description" id="discover-desc">
+                        Every journey begins with a single step. Let us accompany you to explore the beauty of 
+                        Tanjung Pinang and Bintan! Whether you want to heal on beautiful beaches or explore 
+                        exciting corners of the island, we make everything easier with premium experiences and 
+                        unforgettable memories.
+                    </p>
                 </div>
-                <div class="footer-nav">
-                    <a class="nav-item bold">Overview</a>
-                    <a class="nav-item" href="#aboutSection">About Us</a>
-                    <a class="nav-item" href="#gallerySection">Gallery</a>
-                    <a class="nav-item" href="#homeSection">Home</a>
+
+                <div class="featured-grid">
+                    <div class="featured-image slide-in-left">
+                        <img src="src/Image/lagoi.png" alt="Trikora Beach Paradise">
+                    </div>
+                    <div class="featured-content slide-in-right">
+                        <h3>Trikora Beach</h3>
+                        <p id="trikora-desc">
+                            Located on the eastern coast of Bintan Island, Trikora Beach is a tropical paradise 
+                            with soft white sand and crystal-clear turquoise waters. This beach is a favorite 
+                            destination for tourists because of its pristine natural beauty and tranquil atmosphere. 
+                            Perfect for relaxing, swimming, or simply enjoying the stunning ocean views.
+                        </p>
+                        <p id="trikora-desc2" style="color: var(--text-light); margin-bottom: 2rem;">
+                            Authentic and peaceful, Trikora Beach offers a travel experience away from the 
+                            hustle and bustle of the city. Don't forget to try fresh seafood from the local 
+                            beachside restaurants.
+                        </p>
+                        <a href="historytrikora/trikorabeach.html" class="btn-secondary">
+                            Learn More <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
                 </div>
-                <div class="contact-section">
-                    <div class="contact-title">Contact</div>
-                    <div class="message-form">
-                        <div class="input-container">
-                            <i class="fas fa-envelope input-icon"></i>
-                            <textarea class="message-input" placeholder="Enter your message" rows="1"></textarea>
+
+                <div class="featured-grid" style="margin-top: 4rem;">
+                    <div class="featured-content slide-in-left">
+                        <h3>Why Choose Trikora Beach?</h3>
+                        <p id="why-trikora-desc">
+                            Trikora Beach is not just an ordinary tourist destination. The beauty of the 
+                            vast white sand, calm waves, and coconut trees create the perfect tropical 
+                            atmosphere to unwind. The peaceful environment makes it an ideal place for 
+                            family vacations, couples, or even solo travelers.
+                        </p>
+                        <p id="why-trikora-desc2" style="color: var(--text-light); margin-bottom: 2rem;">
+                            Compared to other beaches, Trikora offers a more authentic and natural experience, 
+                            away from the crowds of commercial tourism. Here, you can enjoy true natural 
+                            beauty without distractions.
+                        </p>
+                        <a href="whytrikora/whytrikora.html" class="btn-secondary">
+                            Discover Why <i class="fas fa-arrow-right"></i>
+                        </a>
+                    </div>
+                    <div class="featured-image slide-in-right">
+                        <img src="src/Image/pantai.png" alt="Why Trikora Beach">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section class="section" id="gallery">
+            <div class="container">
+                <div class="gallery-header fade-in">
+                    <div>
+                        <p class="section-subtitle">Gallery</p>
+                        <h2 class="section-title">From The Gallery</h2>
+                        <p class="section-description" id="gallery-desc">
+                            Trikora Beach possesses unparalleled beauty with sunsets and sunrises that 
+                            soothe the eyes. Perfect for travelers seeking peace and wanting to experience 
+                            the atmosphere of a pristine, untouched beach paradise.
+                        </p>
+                    </div>
+                    <button class="view-all-btn">View All Images</button>
+                </div>
+
+                <div class="gallery-grid fade-in">
+                    <div class="gallery-item">
+                        <img src="src/Image/bintan-island.jpg" alt="Bintan Island View">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/pantai-trikora (1).jpg" alt="Trikora Beach Panorama">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/pantai-trikora.jpg" alt="Trikora Beach Shore">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/photo1jpg.jpg" alt="Beach Activities">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/quite-place-with-nice.jpg" alt="Peaceful Beach Scene">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/welcome-to-the-island.jpg" alt="Welcome to Paradise">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/sunset.png" alt="Magnificent Sunset">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="src/Image/sunrise.png" alt="Beautiful Sunrise">
+                        <div class="gallery-overlay"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Travel Experience Section -->
+        <section class="travel-section">
+            <div class="container-wide">
+                <div class="travel-grid fade-in">
+                    <div class="travel-item large">
+                        <img src="src/Image/trikora-beach-club-resort.jpg" alt="Trikora Beach Club Resort">
+                    </div>
+                    <div class="travel-item">
+                        <img src="src/Image/the-beach.jpg" alt="Pristine Beach with White Sand">
+                    </div>
+                    <div class="travel-item">
+                        <img src="src/Image/featured.png" alt="Tropical Resort Restaurant">
+                    </div>
+                    <div class="travel-item">
+                        <img src="src/Image/vila.png" alt="Luxury Overwater Bungalows">
+                    </div>
+                    <div class="travel-item">
+                        <img src="src/Image/penginapan.png" alt="Premium Accommodations">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer" id="contact">
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-brand">
+                        <h3>Bintan Paradise Tourism</h3>
+                        <p>
+                            Your gateway to discovering the pristine beauty and luxury experiences 
+                            of Bintan Island. We specialize in creating unforgettable memories 
+                            in Indonesia's premier tropical destination.
+                        </p>
+                        <div class="language-section">
+                            <label style="color: var(--primary-gold); font-weight: 600;">Language</label>
+                            <div style="display: flex; align-items: center; gap: 10px;">
+                                <img id="flag-preview" src="src/Image/indo.png" alt="Flag" width="24" height="16" style="border-radius: 3px;">
+                                <select class="language-select" id="lang-select">
+                                    <option value="id">Indonesia (ID)</option>
+                                    <option value="en">English (EN)</option>
+                                </select>
+                            </div>
                         </div>
-                        <button class="send-btn">Send</button>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Quick Links</h4>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#destinations">Destinations</a></li>
+                            <li><a href="#gallery">Gallery</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Destinations</h4>
+                        <ul>
+                            <li><a href="historytrikora/trikorabeach.html">Trikora Beach</a></li>
+                            <li><a href="whytrikora/whytrikora.html">Why Trikora</a></li>
+                            <li><a href="#gallery">Beach Gallery</a></li>
+                            <li><a href="#contact">Book Now</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Get In Touch</h4>
+                        <div class="contact-form">
+                            <input type="email" placeholder="Enter your email" class="contact-input">
+                            <textarea placeholder="Your message" rows="3" class="contact-textarea"></textarea>
+                            <button class="send-btn">Send Message</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="copyright">
+                        © 2025 Bintan Paradise Tourism. All Rights Reserved
+                    </div>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
                     </div>
                 </div>
             </div>
         </footer>
-        <div class="footer-bottom">
-            <div class="footer-bottom-container">
-                <div class="copyright">
-                    Create by © Wisata Bahari Bintan 2025. All Rights Reserved
-                </div>
-                <div class="social-icons">
-                    <div class="social-icon facebook"><i class="fab fa-facebook-f"></i></div>
-                    <div class="social-icon twitter"><i class="fab fa-twitter"></i></div>
-                    <div class="social-icon instagram"><i class="fab fa-instagram"></i></div>
-                </div>
-            </div>
-        </div>
-    </div>
+    </main>
     <script>
         const langSelect = document.getElementById("lang-select");
         const flagPreview = document.getElementById("flag-preview");

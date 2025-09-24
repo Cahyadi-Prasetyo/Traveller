@@ -146,6 +146,8 @@ body {
   cursor: pointer;
   padding: 0.5rem;
   z-index: 1001;
+  background: none;
+  border: none;
 }
 
 .mobile-menu-btn span {

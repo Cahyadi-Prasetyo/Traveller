@@ -6,176 +6,172 @@
     <title>Bintan Marine Tourism - Discover Trikora Beach Paradise</title>
     <meta name="description" content="Discover the pristine beauty of Trikora Beach in Bintan Island. Experience luxury tourism with white sandy beaches, crystal clear waters, and premium accommodations.">
     <link rel="stylesheet" href="src/css/style.css">
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
 <body>
     <!-- Header -->
     <header class="header" id="header">
-        <nav class="nav-container">
-            <a href="#home" class="logo">Bintan Paradise</a>
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                Bintan Paradise
+            </a>
             
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
-                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#home" class="nav-link active">Home</a></li>
                 <li><a href="#destinations" class="nav-link">Destinations</a></li>
-                <li><a href="#gallery" class="nav-link">Gallery</a></li>
-                <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#gallery" class="nav-link">Experiences</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
             </ul>
             
+            <div class="header-right">
+                <a href="#" class="nav-link" style="font-weight: 500; font-size: 14px;">Become a host</a>
+                <button class="icon-btn" aria-label="Language">
+                    <i class="fa-solid fa-globe"></i>
+                </button>
+                <div class="user-pill">
+                    <i class="fa-solid fa-bars" style="color: var(--color-muted); font-size: 14px;"></i>
+                    <div style="width: 28px; height: 28px; border-radius: 50%; background: var(--color-muted); color: white; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-user" style="font-size: 14px;"></i>
+                    </div>
+                </div>
+            </div>
+
             <div class="mobile-menu-btn" id="mobile-menu-btn">
                 <span></span>
                 <span></span>
                 <span></span>
             </div>
-        </nav>
+        </div>
         
         <!-- Mobile Menu -->
         <div class="mobile-menu" id="mobile-menu">
             <a href="#home" class="nav-link">Home</a>
-            <a href="#about" class="nav-link">About</a>
             <a href="#destinations" class="nav-link">Destinations</a>
-            <a href="#gallery" class="nav-link">Gallery</a>
-            <a href="#contact" class="nav-link">Contact</a>
+            <a href="#gallery" class="nav-link">Experiences</a>
+            <a href="#about" class="nav-link">About</a>
         </div>
     </header>
 
     <!-- Hero Section -->
     <section class="hero" id="home">
-        <div class="hero-content fade-in">
-            <p class="hero-subtitle">PREMIUM ISLAND GETAWAY</p>
-            <h1 class="hero-title" id="hero-text">Discover Bintan's Hidden Paradise</h1>
-            <p class="hero-description" id="hero-desc">
-                Experience the pristine beauty of Trikora Beach with its white sandy shores, 
-                crystal-clear turquoise waters, and luxury resort accommodations. 
-                Your perfect tropical escape awaits.
-            </p>
-            <a href="#destinations" class="hero-cta">
-                Explore Destinations <i class="fas fa-arrow-right"></i>
-            </a>
-        </div>
-        
-        <!-- Search Card -->
-        <div class="search-card fade-in">
-            <div class="search-item">
-                <div class="search-label">Location</div>
-                <div class="search-value" id="search-location">Bintan Island</div>
-            </div>
-            <div class="search-divider"></div>
-            <div class="search-item">
-                <div class="search-label">Experience</div>
-                <div class="search-value" id="search-experience">Premium Beach Resort</div>
-            </div>
-            <div class="search-divider"></div>
-            <div class="search-item">
-                <div class="search-label">Activities</div>
-                <div class="search-value" id="search-activities">Water Sports & Relaxation</div>
+        <div class="container">
+            <div class="hero-search-container fade-in">
+                <h1 class="display-xl" id="hero-text" style="margin-bottom: 16px;">Inspiration for your next getaway</h1>
+                <p class="body-md" id="hero-desc" style="margin-bottom: 32px;">Discover the pristine beauty of Trikora Beach and luxury resorts in Bintan.</p>
+                
+                <!-- Pill Search Bar -->
+                <div class="search-bar-pill">
+                    <div class="search-segment">
+                        <div class="search-label">Location</div>
+                        <div class="search-placeholder" id="search-location">Bintan Island</div>
+                    </div>
+                    <div class="search-segment">
+                        <div class="search-label">Check in</div>
+                        <div class="search-placeholder" id="search-experience">Add dates</div>
+                    </div>
+                    <div class="search-segment" style="border-right: none; display: flex; justify-content: space-between; align-items: center;">
+                        <div>
+                            <div class="search-label">Guests</div>
+                            <div class="search-placeholder" id="search-activities">Add guests</div>
+                        </div>
+                        <button class="search-orb">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                        </button>
+                    </div>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Main Content -->
     <main class="main-content">
-        <!-- About Section -->
-        <section class="section" id="about">
+        <!-- Destinations Section (Property Cards Grid) -->
+        <section class="section" id="destinations">
             <div class="container">
                 <div class="section-header fade-in">
-                    <p class="section-subtitle">About Bintan</p>
-                    <h2 class="section-title" id="about-title">Discover Indonesia's Premier Island Destination</h2>
-                    <p class="section-description" id="about-desc">
-                        Explore the natural wonders of Bintan Island, where pristine beaches meet luxury accommodations. 
-                        Experience the warmth of local hospitality on your exciting adventure in this enchanting paradise.
-                    </p>
+                    <h2>Explore Bintan</h2>
+                    <p>Beautiful properties and beachfront resorts</p>
                 </div>
-                
-                <div class="featured-section">
-                    <div class="container">
-                        <div class="featured-grid">
-                            <div class="featured-content slide-in-left">
-                                <span class="section-subtitle">RIAU ISLANDS</span>
-                                <h3 id="kepri-title">Kepulauan Riau</h3>
-                                <p id="kepri-desc">
-                                    Discover the authentic beauty of the Riau Islands, a tropical paradise 
-                                    showcasing stunning natural panoramas and pristine white sandy beaches 
-                                    across Bintan Island's magnificent coastline.
-                                </p>
-                                <div style="display: flex; align-items: center; gap: 1rem; margin-top: 1.5rem;">
-                                    <div style="display: flex; align-items: center; gap: 0.5rem;">
-                                        <div style="background: var(--accent-teal); color: white; padding: 0.5rem; border-radius: 50%; width: 40px; height: 40px; display: flex; align-items: center; justify-content: center;">
-                                            <i class="fa-solid fa-globe"></i>
-                                        </div>
-                                        <span style="color: var(--accent-teal); font-weight: 600;">Nature & Adventure</span>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="featured-image slide-in-right">
-                                <img src="src/Image/Kepri.png" alt="Kepulauan Riau Beauty">
-                            </div>
+
+                <div class="grid-4 fade-in">
+                    <!-- Card 1 -->
+                    <a href="historytrikora/trikorabeach.html" class="property-card">
+                        <div class="property-card-photo">
+                            <span class="badge-guest">Guest favorite</span>
+                            <i class="fa-regular fa-heart heart-btn"></i>
+                            <img src="src/Image/lagoi.png" alt="Trikora Beach">
                         </div>
-                    </div>
+                        <div class="property-meta">
+                            <div class="property-title">Trikora Beach <span style="font-weight: 400; display:flex; align-items:center; gap: 4px;"><i class="fa-solid fa-star" style="font-size: 12px;"></i> 4.98</span></div>
+                            <div class="property-subtitle">Beachfront property</div>
+                            <div class="property-subtitle">Oct 12 - 17</div>
+                            <div class="property-price"><span style="font-weight: 600;">$120</span> <span style="font-weight: 400; color: var(--color-muted);">night</span></div>
+                        </div>
+                    </a>
+
+                    <!-- Card 2 -->
+                    <a href="whytrikora/whytrikora.html" class="property-card">
+                        <div class="property-card-photo">
+                            <i class="fa-regular fa-heart heart-btn"></i>
+                            <img src="src/Image/pantai.png" alt="Trikora Resorts">
+                        </div>
+                        <div class="property-meta">
+                            <div class="property-title">Lagoi Bay Villa <span style="font-weight: 400; display:flex; align-items:center; gap: 4px;"><i class="fa-solid fa-star" style="font-size: 12px;"></i> 4.85</span></div>
+                            <div class="property-subtitle">Luxury resort</div>
+                            <div class="property-subtitle">Nov 2 - 7</div>
+                            <div class="property-price"><span style="font-weight: 600;">$350</span> <span style="font-weight: 400; color: var(--color-muted);">night</span></div>
+                        </div>
+                    </a>
+
+                    <!-- Card 3 -->
+                    <a href="#" class="property-card">
+                        <div class="property-card-photo">
+                            <i class="fa-regular fa-heart heart-btn"></i>
+                            <img src="src/Image/vila.png" alt="Overwater Bungalow">
+                        </div>
+                        <div class="property-meta">
+                            <div class="property-title">Bintan Lagoon <span style="font-weight: 400; display:flex; align-items:center; gap: 4px;"><i class="fa-solid fa-star" style="font-size: 12px;"></i> 4.92</span></div>
+                            <div class="property-subtitle">Ocean view</div>
+                            <div class="property-subtitle">Dec 10 - 15</div>
+                            <div class="property-price"><span style="font-weight: 600;">$210</span> <span style="font-weight: 400; color: var(--color-muted);">night</span></div>
+                        </div>
+                    </a>
+
+                    <!-- Card 4 -->
+                    <a href="#" class="property-card">
+                        <div class="property-card-photo">
+                            <span class="badge-guest">Guest favorite</span>
+                            <i class="fa-regular fa-heart heart-btn"></i>
+                            <img src="src/Image/penginapan.png" alt="Premium Room">
+                        </div>
+                        <div class="property-meta">
+                            <div class="property-title">Treasure Bay <span style="font-weight: 400; display:flex; align-items:center; gap: 4px;"><i class="fa-solid fa-star" style="font-size: 12px;"></i> 5.0</span></div>
+                            <div class="property-subtitle">Near Crystal Lagoon</div>
+                            <div class="property-subtitle">Jan 5 - 10</div>
+                            <div class="property-price"><span style="font-weight: 600;">$180</span> <span style="font-weight: 400; color: var(--color-muted);">night</span></div>
+                        </div>
+                    </a>
                 </div>
             </div>
         </section>
 
-        <!-- Destinations Section -->
-        <section class="section featured-section" id="destinations">
+        <!-- About / Feature Row Section -->
+        <section class="section" id="about" style="background-color: var(--color-surface-soft);">
             <div class="container">
-                <div class="section-header fade-in">
-                    <p class="section-subtitle">Our Destinations</p>
-                    <h2 class="section-title">Discover Tanjung Pinang & Bintan</h2>
-                    <p class="section-description" id="discover-desc">
-                        Every journey begins with a single step. Let us accompany you to explore the beauty of 
-                        Tanjung Pinang and Bintan! Whether you want to heal on beautiful beaches or explore 
-                        exciting corners of the island, we make everything easier with premium experiences and 
-                        unforgettable memories.
-                    </p>
-                </div>
-
-                <div class="featured-grid">
-                    <div class="featured-image slide-in-left">
-                        <img src="src/Image/lagoi.png" alt="Trikora Beach Paradise">
+                <div class="feature-row fade-in">
+                    <div class="feature-content">
+                        <h2 class="display-lg" style="margin-bottom: 24px;" id="kepri-title">Kepulauan Riau & Bintan</h2>
+                        <p class="body-md" style="margin-bottom: 24px;" id="kepri-desc">
+                            Discover the authentic beauty of the Riau Islands, a tropical paradise 
+                            showcasing stunning natural panoramas and pristine white sandy beaches 
+                            across Bintan Island's magnificent coastline.
+                        </p>
+                        <a href="#destinations" class="btn-primary">Explore Region</a>
                     </div>
-                    <div class="featured-content slide-in-right">
-                        <h3>Trikora Beach</h3>
-                        <p id="trikora-desc">
-                            Located on the eastern coast of Bintan Island, Trikora Beach is a tropical paradise 
-                            with soft white sand and crystal-clear turquoise waters. This beach is a favorite 
-                            destination for tourists because of its pristine natural beauty and tranquil atmosphere. 
-                            Perfect for relaxing, swimming, or simply enjoying the stunning ocean views.
-                        </p>
-                        <p id="trikora-desc2" style="color: var(--text-light); margin-bottom: 2rem;">
-                            Authentic and peaceful, Trikora Beach offers a travel experience away from the 
-                            hustle and bustle of the city. Don't forget to try fresh seafood from the local 
-                            beachside restaurants.
-                        </p>
-                        <a href="historytrikora/trikorabeach.html" class="btn-secondary">
-                            Learn More <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                </div>
-
-                <div class="featured-grid" style="margin-top: 4rem;">
-                    <div class="featured-content slide-in-left">
-                        <h3>Why Choose Trikora Beach?</h3>
-                        <p id="why-trikora-desc">
-                            Trikora Beach is not just an ordinary tourist destination. The beauty of the 
-                            vast white sand, calm waves, and coconut trees create the perfect tropical 
-                            atmosphere to unwind. The peaceful environment makes it an ideal place for 
-                            family vacations, couples, or even solo travelers.
-                        </p>
-                        <p id="why-trikora-desc2" style="color: var(--text-light); margin-bottom: 2rem;">
-                            Compared to other beaches, Trikora offers a more authentic and natural experience, 
-                            away from the crowds of commercial tourism. Here, you can enjoy true natural 
-                            beauty without distractions.
-                        </p>
-                        <a href="whytrikora/whytrikora.html" class="btn-secondary">
-                            Discover Why <i class="fas fa-arrow-right"></i>
-                        </a>
-                    </div>
-                    <div class="featured-image slide-in-right">
-                        <img src="src/Image/pantai.png" alt="Why Trikora Beach">
+                    <div class="feature-image">
+                        <img src="src/Image/Kepri.png" alt="Kepulauan Riau Beauty">
                     </div>
                 </div>
             </div>
@@ -184,74 +180,26 @@
         <!-- Gallery Section -->
         <section class="section" id="gallery">
             <div class="container">
-                <div class="gallery-header fade-in">
+                <div class="section-header fade-in" style="display: flex; justify-content: space-between; align-items: flex-end;">
                     <div>
-                        <p class="section-subtitle">Gallery</p>
-                        <h2 class="section-title">From The Gallery</h2>
-                        <p class="section-description" id="gallery-desc">
-                            Trikora Beach possesses unparalleled beauty with sunsets and sunrises that 
-                            soothe the eyes. Perfect for travelers seeking peace and wanting to experience 
-                            the atmosphere of a pristine, untouched beach paradise.
-                        </p>
+                        <h2>Experiences</h2>
+                        <p>Discover things to do at Trikora Beach</p>
                     </div>
-                    <button class="view-all-btn">View All Images</button>
+                    <button class="btn-secondary view-all-btn">Show all photos</button>
                 </div>
 
-                <div class="gallery-grid fade-in">
-                    <div class="gallery-item">
-                        <img src="src/Image/bintan-island.jpg" alt="Bintan Island View">
-                        <div class="gallery-overlay"></div>
-                    </div>
-                    <div class="gallery-item">
+                <div class="grid-4 fade-in">
+                    <div class="property-card-photo">
                         <img src="src/Image/pantai-trikora (1).jpg" alt="Trikora Beach Panorama">
-                        <div class="gallery-overlay"></div>
                     </div>
-                    <div class="gallery-item">
-                        <img src="src/Image/pantai-trikora.jpg" alt="Trikora Beach Shore">
-                        <div class="gallery-overlay"></div>
-                    </div>
-                    <div class="gallery-item">
+                    <div class="property-card-photo">
                         <img src="src/Image/photo1jpg.jpg" alt="Beach Activities">
-                        <div class="gallery-overlay"></div>
                     </div>
-                    <div class="gallery-item">
-                        <img src="src/Image/quite-place-with-nice.jpg" alt="Peaceful Beach Scene">
-                        <div class="gallery-overlay"></div>
-                    </div>
-                    <div class="gallery-item">
-                        <img src="src/Image/welcome-to-the-island.jpg" alt="Welcome to Paradise">
-                        <div class="gallery-overlay"></div>
-                    </div>
-                    <div class="gallery-item">
+                    <div class="property-card-photo">
                         <img src="src/Image/sunset.png" alt="Magnificent Sunset">
-                        <div class="gallery-overlay"></div>
                     </div>
-                    <div class="gallery-item">
+                    <div class="property-card-photo">
                         <img src="src/Image/sunrise.png" alt="Beautiful Sunrise">
-                        <div class="gallery-overlay"></div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Travel Experience Section -->
-        <section class="travel-section">
-            <div class="container-wide">
-                <div class="travel-grid fade-in">
-                    <div class="travel-item large">
-                        <img src="src/Image/trikora-beach-club-resort.jpg" alt="Trikora Beach Club Resort">
-                    </div>
-                    <div class="travel-item">
-                        <img src="src/Image/the-beach.jpg" alt="Pristine Beach with White Sand">
-                    </div>
-                    <div class="travel-item">
-                        <img src="src/Image/featured.png" alt="Tropical Resort Restaurant">
-                    </div>
-                    <div class="travel-item">
-                        <img src="src/Image/vila.png" alt="Luxury Overwater Bungalows">
-                    </div>
-                    <div class="travel-item">
-                        <img src="src/Image/penginapan.png" alt="Premium Accommodations">
                     </div>
                 </div>
             </div>
@@ -260,64 +208,70 @@
         <!-- Footer -->
         <footer class="footer" id="contact">
             <div class="container">
-                <div class="footer-content">
-                    <div class="footer-brand">
-                        <h3>Bintan Paradise Tourism</h3>
-                        <p>
-                            Your gateway to discovering the pristine beauty and luxury experiences 
-                            of Bintan Island. We specialize in creating unforgettable memories 
-                            in Indonesia's premier tropical destination.
-                        </p>
-                        <div class="language-section">
-                            <label style="color: var(--primary-gold); font-weight: 600;">Language</label>
-                            <div style="display: flex; align-items: center; gap: 10px;">
-                                <img id="flag-preview" src="src/Image/indo.png" alt="Flag" width="24" height="16" style="border-radius: 3px;">
-                                <select class="language-select" id="lang-select">
-                                    <option value="id">Indonesia (ID)</option>
-                                    <option value="en">English (EN)</option>
-                                </select>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="footer-section">
-                        <h4>Quick Links</h4>
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <h4>Support</h4>
                         <ul>
-                            <li><a href="#home">Home</a></li>
-                            <li><a href="#about">About Us</a></li>
-                            <li><a href="#destinations">Destinations</a></li>
-                            <li><a href="#gallery">Gallery</a></li>
+                            <li><a href="#">Help Center</a></li>
+                            <li><a href="#">AirCover</a></li>
+                            <li><a href="#">Anti-discrimination</a></li>
+                            <li><a href="#">Disability support</a></li>
+                            <li><a href="#">Cancellation options</a></li>
+                            <li><a href="#">Report neighborhood concern</a></li>
                         </ul>
                     </div>
 
-                    <div class="footer-section">
-                        <h4>Destinations</h4>
+                    <div class="footer-col">
+                        <h4>Hosting</h4>
                         <ul>
-                            <li><a href="historytrikora/trikorabeach.html">Trikora Beach</a></li>
-                            <li><a href="whytrikora/whytrikora.html">Why Trikora</a></li>
-                            <li><a href="#gallery">Beach Gallery</a></li>
-                            <li><a href="#contact">Book Now</a></li>
+                            <li><a href="#">Airbnb your home</a></li>
+                            <li><a href="#">AirCover for Hosts</a></li>
+                            <li><a href="#">Hosting resources</a></li>
+                            <li><a href="#">Community forum</a></li>
+                            <li><a href="#">Hosting responsibly</a></li>
                         </ul>
                     </div>
 
-                    <div class="footer-section">
-                        <h4>Get In Touch</h4>
-                        <div class="contact-form">
-                            <input type="email" placeholder="Enter your email" class="contact-input">
-                            <textarea placeholder="Your message" rows="3" class="contact-textarea"></textarea>
-                            <button class="send-btn">Send Message</button>
-                        </div>
+                    <div class="footer-col">
+                        <h4>Bintan Paradise</h4>
+                        <ul>
+                            <li><a href="#home">Newsroom</a></li>
+                            <li><a href="#about">New features</a></li>
+                            <li><a href="#destinations">Careers</a></li>
+                            <li><a href="#gallery">Investors</a></li>
+                            <li><a href="#">Gift cards</a></li>
+                        </ul>
                     </div>
                 </div>
 
-                <div class="footer-bottom">
-                    <div class="copyright">
-                        © 2025 Bintan Paradise Tourism. All Rights Reserved
+                <div class="legal-band">
+                    <div class="legal-links">
+                        <span>© 2026 Bintan Paradise Tourism, Inc.</span>
+                        <span>·</span>
+                        <a href="#">Terms</a>
+                        <span>·</span>
+                        <a href="#">Sitemap</a>
+                        <span>·</span>
+                        <a href="#">Privacy</a>
+                        <span>·</span>
+                        <a href="#">Your Privacy Choices</a>
                     </div>
-                    <div class="social-icons">
-                        <a href="#" class="social-icon facebook"><i class="fab fa-facebook-f"></i></a>
-                        <a href="#" class="social-icon twitter"><i class="fab fa-twitter"></i></a>
-                        <a href="#" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+                    <div class="footer-right">
+                        <div class="lang-selector">
+                            <i class="fa-solid fa-globe"></i>
+                            <select id="lang-select" style="background: transparent; border: none; font-family: inherit; font-weight: 500; font-size: 14px; color: var(--color-ink); cursor: pointer; outline: none;">
+                                <option value="en">English (US)</option>
+                                <option value="id">Indonesia (ID)</option>
+                            </select>
+                        </div>
+                        <div class="lang-selector">
+                            <span>$</span> USD
+                        </div>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -330,7 +284,6 @@
         const navLinks = document.querySelectorAll('.mobile-menu .nav-link');
 
         mobileMenuBtn.addEventListener('click', () => {
-            mobileMenuBtn.classList.toggle('active');
             mobileMenu.classList.toggle('active');
             document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : 'auto';
         });
@@ -338,7 +291,6 @@
         // Close mobile menu when clicking on links
         navLinks.forEach(link => {
             link.addEventListener('click', () => {
-                mobileMenuBtn.classList.remove('active');
                 mobileMenu.classList.remove('active');
                 document.body.style.overflow = 'auto';
             });
@@ -347,7 +299,7 @@
         // Header scroll effect
         const header = document.getElementById('header');
         window.addEventListener('scroll', () => {
-            if (window.scrollY > 100) {
+            if (window.scrollY > 20) {
                 header.classList.add('scrolled');
             } else {
                 header.classList.remove('scrolled');
@@ -369,56 +321,28 @@
             });
         });
 
-        // Language functionality
-        const langSelect = document.getElementById("lang-select");
-        const flagPreview = document.getElementById("flag-preview");
-
-        const flagMap = {
-            id: "src/Image/indo.png",
-            en: "src/Image/en.png",
-        };
-
-        langSelect.addEventListener("change", function () {
-            flagPreview.src = flagMap[this.value];
-        });
-
-        // Contact form functionality
-        const contactForm = document.querySelector('.contact-form');
-        const contactInput = document.querySelector('.contact-input');
-        const contactTextarea = document.querySelector('.contact-textarea');
-        const sendBtn = document.querySelector('.send-btn');
-
-        sendBtn.addEventListener('click', function(e) {
-            e.preventDefault();
-            const email = contactInput.value.trim();
-            const message = contactTextarea.value.trim();
-            
-            if (email && message) {
-                alert('Thank you for your message! We will get back to you soon.');
-                contactInput.value = '';
-                contactTextarea.value = '';
-            } else {
-                alert('Please fill in both email and message fields.');
-            }
-        });
-
         // Gallery functionality
         const viewAllBtn = document.querySelector('.view-all-btn');
-        viewAllBtn.addEventListener('click', function() {
-            alert('Gallery feature coming soon! Browse our beautiful collection of Trikora Beach images.');
-        });
+        if (viewAllBtn) {
+            viewAllBtn.addEventListener('click', function() {
+                alert('Gallery feature coming soon! Browse our beautiful collection of Trikora Beach images.');
+            });
+        }
 
-        // Social media icons
-        const socialIcons = document.querySelectorAll('.social-icon');
-        socialIcons.forEach(icon => {
-            icon.addEventListener('click', function(e) {
-                e.preventDefault();
-                let platform = "";
-                if (this.classList.contains('facebook')) platform = "Facebook";
-                else if (this.classList.contains('twitter')) platform = "Twitter";
-                else if (this.classList.contains('instagram')) platform = "Instagram";
-                
-                alert(`Connecting to ${platform} - Bintan Paradise Tourism`);
+        // Heart button toggle
+        document.querySelectorAll('.heart-btn').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                e.preventDefault(); // Prevent navigating if wrapped in an anchor
+                e.stopPropagation();
+                if(this.classList.contains('fa-regular')) {
+                    this.classList.remove('fa-regular');
+                    this.classList.add('fa-solid');
+                    this.style.color = 'var(--color-primary)';
+                } else {
+                    this.classList.remove('fa-solid');
+                    this.classList.add('fa-regular');
+                    this.style.color = 'white';
+                }
             });
         });
 
@@ -436,8 +360,7 @@
             });
         }, observerOptions);
 
-        // Observe all animation elements
-        document.querySelectorAll('.fade-in, .slide-in-left, .slide-in-right').forEach(el => {
+        document.querySelectorAll('.fade-in').forEach(el => {
             observer.observe(el);
         });
 
@@ -445,12 +368,16 @@
         document.addEventListener("DOMContentLoaded", function () {
             const savedLang = localStorage.getItem("lang") || "id";
             document.getElementById("lang-select").value = savedLang;
-            applyLanguage(savedLang);
+            if (typeof applyLanguage === "function") {
+                applyLanguage(savedLang);
+            }
 
             document.getElementById("lang-select").addEventListener("change", function () {
                 const selectedLang = this.value;
                 localStorage.setItem("lang", selectedLang);
-                applyLanguage(selectedLang);
+                if (typeof applyLanguage === "function") {
+                    applyLanguage(selectedLang);
+                }
             });
         });
     </script>

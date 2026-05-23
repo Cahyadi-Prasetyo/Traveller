@@ -85,3 +85,63 @@ function applyLanguage(lang) {
     }
   }
 }
+
+// Global Button Functionalities
+document.addEventListener("DOMContentLoaded", function() {
+  // 1. Become a host
+  const hostBtn = document.querySelector('.header-right .nav-link');
+  if (hostBtn) {
+      hostBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          alert('Host registration feature coming soon!');
+      });
+  }
+
+  // 2. Globe Icon in Header (Scroll to footer language selector)
+  const globeBtn = document.querySelector('.header-right .icon-btn');
+  if (globeBtn) {
+      globeBtn.addEventListener('click', (e) => {
+          e.preventDefault();
+          const footerLang = document.getElementById('lang-select');
+          if (footerLang) {
+              footerLang.scrollIntoView({ behavior: 'smooth', block: 'center' });
+              setTimeout(() => footerLang.focus(), 500);
+          }
+      });
+  }
+
+  // 3. User Pill
+  const userPill = document.querySelector('.user-pill');
+  if (userPill) {
+      userPill.addEventListener('click', () => {
+          alert('User profile and authentication coming soon!');
+      });
+  }
+
+  // 4. Search Orb (only in index.html)
+  const searchOrb = document.querySelector('.search-orb');
+  if (searchOrb) {
+      searchOrb.addEventListener('click', (e) => {
+          e.preventDefault();
+          alert('Search functionality coming soon!');
+      });
+  }
+
+  // 5. Footer Links & Legal Links
+  const footerLinks = document.querySelectorAll('.footer-col a, .legal-links a');
+  footerLinks.forEach(link => {
+      link.addEventListener('click', (e) => {
+          e.preventDefault();
+          alert('This page is currently under construction.');
+      });
+  });
+
+  // 6. Social Icons
+  const socialIcons = document.querySelectorAll('.social-icons a');
+  socialIcons.forEach(icon => {
+      icon.addEventListener('click', (e) => {
+          e.preventDefault();
+          alert('Redirecting to social media platform...');
+      });
+  });
+});

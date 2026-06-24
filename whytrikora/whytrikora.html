@@ -1,113 +1,283 @@
 <!DOCTYPE html>
 <html lang="id">
-  <head>
+<head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Sejarah Pantai Trikora</title>
-    <link rel="stylesheet" href="whytrikora.css" />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,400;0,600;0,700;0,800;1,600&display=swap"
-    />
-  </head>
-  <body>
-    <div class="container">
-      <header class="header">
-        <p class="subtitle">About Us</p>
-      </header>
+    <title>Why Choose Trikora Beach - Bintan Paradise Tourism</title>
+    <meta name="description" content="Discover why Trikora Beach stands out as Bintan's premier destination. Learn about its pristine beauty, eco-tourism potential, and authentic tropical experience.">
+    <!-- Unified Stylesheet -->
+    <link rel="stylesheet" href="../src/css/style.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <!-- Header Navigation -->
+    <header class="header" id="header">
+        <div class="container nav-container">
+            <a href="../index.html" class="logo">
+                <i class="fa-solid fa-umbrella-beach"></i>
+                Bintan Paradise
+            </a>
+            
+            <ul class="nav-menu" id="nav-menu">
+                <li><a href="../index.html#home" class="nav-link">Home</a></li>
+                <li><a href="../index.html#destinations" class="nav-link">Destinations</a></li>
+                <li><a href="../index.html#gallery" class="nav-link">Experiences</a></li>
+                <li><a href="../index.html#about" class="nav-link">About</a></li>
+            </ul>
+            
+            <div class="header-right">
+                <a href="#" class="nav-link" style="font-weight: 500; font-size: 14px;">Become a host</a>
+                <button class="icon-btn" aria-label="Language">
+                    <i class="fa-solid fa-globe"></i>
+                </button>
+                <div class="user-pill">
+                    <i class="fa-solid fa-bars" style="color: var(--color-muted); font-size: 14px;"></i>
+                    <div style="width: 28px; height: 28px; border-radius: 50%; background: var(--color-muted); color: white; display: flex; align-items: center; justify-content: center;">
+                        <i class="fa-solid fa-user" style="font-size: 14px;"></i>
+                    </div>
+                </div>
+            </div>
 
-      <section class="content-section">
-        <div class="image-column">
-          <img src="banyan.jpg" alt="Pemandangan Pantai Trikora" />
+            <div class="mobile-menu-btn" id="mobile-menu-btn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
         </div>
-        <div class="text-column">
-          <div class="judul">
-            <h1>Why Trikora Beach</h1>
-          </div>
-          <p id="teks-why1">
-            Pantai Trikora merupakan salah satu destinasi wisata unggulan yang
-            terletak di Pulau Bintan, Kepulauan Riau. Dengan garis pantai yang
-            membentang panjang, pasir putih yang lembut, dan air laut yang
-            jernih kebiruan, Trikora menghadirkan pesona alam yang masih asri
-            dan alami. Pantai ini sangat direkomendasikan bagi wisatawan yang
-            mencari ketenangan dan keindahan tropis jauh dari keramaian kota.
-            Selain keindahan panoramanya, Pantai Trikora juga memiliki nilai
-            budaya dan sejarah yang melekat, menjadikannya tempat yang ideal
-            untuk wisata edukatif sekaligus rekreasi.
-          </p>
-          <p id="teks-why2">
-            Akses menuju pantai ini relatif mudah, dengan infrastruktur yang
-            terus berkembang, serta tersedia berbagai penginapan dan fasilitas
-            wisata yang memadai. Aktivitas seperti snorkeling, berenang,
-            memancing, hingga menikmati kuliner laut lokal menjadi daya tarik
-            tambahan yang tidak boleh dilewatkan. Dengan kombinasi keindahan
-            alam, kenyamanan, dan nilai sejarahnya, Pantai Trikora adalah
-            pilihan tepat untuk perancangan destinasi wisata yang berkesan dan
-            berkelanjutan.
-          </p>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobile-menu">
+            <a href="../index.html#home" class="nav-link">Home</a>
+            <a href="../index.html#destinations" class="nav-link">Destinations</a>
+            <a href="../index.html#gallery" class="nav-link">Experiences</a>
+            <a href="../index.html#about" class="nav-link">About</a>
         </div>
-      </section>
+    </header>
 
-      <section class="content-section reverse">
-        <div class="image-column2">
-          <img src="trikora.jpg" alt="Suasana Pantai Trikora Lainnya" />
-        </div>
-        <div class="text-column">
-          <p id="teks-why3">
-            Pantai Trikora, yang terletak di sisi timur Pulau Bintan, merupakan
-            permata tersembunyi di Kepulauan Riau yang menawarkan pengalaman
-            wisata pantai yang autentik dan memikat. Keindahan alamnya yang
-            alami, dengan hamparan pasir putih bersih, batu-batu granit eksotis,
-            serta air laut yang tenang dan jernih, menjadikan Pantai Trikora
-            sebagai destinasi yang ideal untuk relaksasi maupun eksplorasi alam.
-            Dibandingkan dengan destinasi pantai lainnya, Trikora memiliki
-            keunggulan dalam suasana yang lebih tenang dan belum terlalu ramai
-            oleh wisatawan, sehingga cocok bagi pelancong yang mencari kedamaian
-            dan ingin merasakan suasana pantai yang masih alami. Pantai ini juga
-            sangat cocok dijadikan lokasi untuk desain wisata yang mengedepankan
-            konsep eco-tourism, karena lingkungannya yang masih sangat terjaga
-            dan bersih.
-          </p>
-          <p id="teks-why4">
-            Selain keindahan alam, Pantai Trikora juga memiliki nilai sejarah
-            dan budaya yang menarik untuk diangkat dalam desain wisata. Wilayah
-            ini pernah menjadi bagian dari sejarah perjuangan nasional, yang
-            dapat dikaitkan dengan edukasi wisata sejarah lokal. Fasilitas di
-            sekitar pantai pun mulai berkembang—mulai dari resort, penginapan
-            lokal (homestay), tempat makan khas laut, hingga penyedia jasa
-            aktivitas wisata seperti snorkeling, kano, dan tur laut. Potensi
-            pemberdayaan masyarakat lokal juga besar, sehingga sangat
-            memungkinkan untuk menciptakan konsep wisata berbasis komunitas yang
-            inklusif dan berkelanjutan.
-          </p>
-        </div>
-      </section>
+    <!-- Main Editorial Content -->
+    <main class="main-content" style="padding-top: 120px; background-color: var(--color-canvas);">
+        <div class="container fade-in">
+            <!-- Article Header -->
+            <div style="max-width: 800px; margin: 0 auto 64px auto; text-align: center;">
+                <div style="display: flex; justify-content: center; align-items: center; gap: 8px; margin-bottom: 16px; color: var(--color-muted); font-size: 14px; font-weight: 500;">
+                    <a href="../index.html" style="color: var(--color-ink); text-decoration: none;">Home</a>
+                    <span>/</span>
+                    <span>Why Choose Trikora Beach</span>
+                </div>
+                <h1 class="display-xl" style="margin-bottom: 16px;">Why Choose Trikora Beach</h1>
+                <p class="body-md">Discover why Trikora Beach stands out as Bintan's premier destination.</p>
+            </div>
 
-      <div class="back-button-container">
-        <a href="../index.html" class="back-button" id="tombolKembali"
-          >Back To Home</a
-        >
-      </div>
-    </div>
+            <!-- Content Section 1 -->
+            <section class="section" style="padding-top: 0;">
+                <div class="feature-row fade-in">
+                    <div class="feature-content" style="padding-right: 48px;">
+                        <h2 class="display-lg" style="margin-bottom: 24px;">Premier Island Destination</h2>
+                        <p class="body-md" style="margin-bottom: 16px;" id="teks-why1">
+                            Trikora Beach is one of the leading tourist destinations located on Bintan Island, 
+                            Riau Islands. With a long stretch of coastline, soft white sand, and clear bluish 
+                            sea water, Trikora presents a natural charm that is still beautiful and pristine. 
+                            This beach is highly recommended for travelers looking for tranquility and tropical 
+                            beauty away from the hustle and bustle of the city. In addition to its panoramic 
+                            beauty, Trikora Beach also has inherent cultural and historical value, making it 
+                            an ideal place for both educational and recreational tourism.
+                        </p>
+                        <p class="body-md" id="teks-why2">
+                            Access to this beach is relatively easy, with infrastructure that continues to 
+                            develop and adequate lodging and tourist facilities available. Activities such as 
+                            snorkeling, swimming, fishing, and enjoying local seafood are additional attractions 
+                            that should not be missed. With its combination of natural beauty, comfort, and 
+                            historical value, Trikora Beach is the right choice for designing a memorable 
+                            and sustainable tourist destination.
+                        </p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="banyan.jpg" alt="Trikora Beach Natural Beauty" style="aspect-ratio: 4/3; object-fit: cover;" />
+                    </div>
+                </div>
+            </section>
+
+            <!-- Content Section 2 -->
+            <section class="section" style="padding-top: 0;">
+                <div class="feature-row fade-in" style="flex-direction: row-reverse;">
+                    <div class="feature-content" style="padding-left: 48px;">
+                        <h2 class="display-lg" style="margin-bottom: 24px;">Authentic Paradise Experience</h2>
+                        <p class="body-md" style="margin-bottom: 16px;" id="teks-why3">
+                            Trikora Beach, located on the eastern side of Bintan Island, is a hidden gem 
+                            in the Riau Islands that offers an authentic and enchanting beach tourism experience. 
+                            Its natural beauty, with pristine white sand, exotic granite boulders, and calm, 
+                            clear waters, makes Trikora Beach an ideal destination for relaxation and nature 
+                            exploration. Compared to other beach destinations, Trikora has the advantage of 
+                            a quieter atmosphere and is not too crowded with tourists, making it suitable 
+                            for travelers who are looking for peace and want to experience an unspoiled 
+                            beach atmosphere.
+                        </p>
+                        <p class="body-md" id="teks-why4">
+                            In addition to its natural beauty, Trikora Beach also has historical and cultural 
+                            values that are interesting for tourism design. The area was once part of the 
+                            history of the national struggle, which can be linked to local history tourism 
+                            education. Facilities around the beach have also begun to develop—from resorts, 
+                            local inns (homestays), seafood eateries, to tourist activity service providers 
+                            such as snorkeling, canoeing, and sea tours. The potential for empowering local 
+                            communities is also great, making it possible to create an inclusive and sustainable 
+                            community-based tourism concept.
+                        </p>
+                    </div>
+                    <div class="feature-image">
+                        <img src="trikora.jpg" alt="Pristine Trikora Beach Experience" style="aspect-ratio: 4/3; object-fit: cover;" />
+                    </div>
+                </div>
+            </section>
+
+            <!-- Back Button -->
+            <div style="text-align: center; padding-bottom: 80px;">
+                <a href="../index.html" class="btn-secondary" id="tombolKembali">
+                    <i class="fa-solid fa-arrow-left" style="margin-right: 8px;"></i> Back To Home
+                </a>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h4>Support</h4>
+                    <ul>
+                        <li><a href="#">Help Center</a></li>
+                        <li><a href="#">AirCover</a></li>
+                        <li><a href="#">Anti-discrimination</a></li>
+                        <li><a href="#">Disability support</a></li>
+                        <li><a href="#">Cancellation options</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Hosting</h4>
+                    <ul>
+                        <li><a href="#">Airbnb your home</a></li>
+                        <li><a href="#">AirCover for Hosts</a></li>
+                        <li><a href="#">Hosting resources</a></li>
+                        <li><a href="#">Community forum</a></li>
+                        <li><a href="#">Hosting responsibly</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h4>Bintan Paradise</h4>
+                    <ul>
+                        <li><a href="#">Newsroom</a></li>
+                        <li><a href="#">New features</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Investors</a></li>
+                        <li><a href="#">Gift cards</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="legal-band">
+                <div class="legal-links">
+                    <span>© 2026 Bintan Paradise Tourism, Inc.</span>
+                    <span>·</span>
+                    <a href="#">Terms</a>
+                    <span>·</span>
+                    <a href="#">Sitemap</a>
+                    <span>·</span>
+                    <a href="#">Privacy</a>
+                </div>
+                <div class="footer-right">
+                    <div class="lang-selector">
+                        <i class="fa-solid fa-globe"></i>
+                        <select id="lang-select" style="background: transparent; border: none; font-family: inherit; font-weight: 500; font-size: 14px; color: var(--color-ink); cursor: pointer; outline: none;">
+                            <option value="en">English (US)</option>
+                            <option value="id">Indonesia (ID)</option>
+                        </select>
+                    </div>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
 
     <script>
-      // Bagian JavaScript untuk fungsionalitas tambahan
-      const tombolKembali = document.getElementById("tombolKembali");
-
-      if (tombolKembali) {
-        tombolKembali.addEventListener("click", function (event) {
-          event.preventDefault();
-          // Ganti dengan aksi yang diinginkan, contoh:
-          window.location.href = "../index.html";
-          alert('Tombol "Back To Home" diklik!');
-          console.log("Tombol kembali telah diaktifkan.");
+        // Header scroll effect
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
         });
-      }
+
+        // Mobile Menu Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const navLinks = document.querySelectorAll('.mobile-menu .nav-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('active');
+            document.body.style.overflow = mobileMenu.classList.contains('active') ? 'hidden' : 'auto';
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.remove('active');
+                document.body.style.overflow = 'auto';
+            });
+        });
+
+        // Smooth animations on scroll
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Back button functionality
+        const tombolKembali = document.getElementById("tombolKembali");
+        if (tombolKembali) {
+            tombolKembali.addEventListener("click", function (event) {
+                event.preventDefault();
+                window.location.href = "../index.html";
+            });
+        }
     </script>
+    
     <script src="../lang.js"></script>
     <script>
-      const savedLang = localStorage.getItem("lang") || "id";
-      applyLanguage(savedLang);
+        document.addEventListener("DOMContentLoaded", function () {
+            const savedLang = localStorage.getItem("lang") || "id";
+            document.getElementById("lang-select").value = savedLang;
+            if (typeof applyLanguage === "function") {
+                applyLanguage(savedLang);
+            }
+
+            document.getElementById("lang-select").addEventListener("change", function () {
+                const selectedLang = this.value;
+                localStorage.setItem("lang", selectedLang);
+                if (typeof applyLanguage === "function") {
+                    applyLanguage(selectedLang);
+                }
+            });
+        });
     </script>
-  </body>
+</body>
 </html>
